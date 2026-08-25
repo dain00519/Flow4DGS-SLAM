@@ -16,7 +16,7 @@ tqdm
 matplotlib==3.5.3
 argparse
 ultralytics
-plyfiles
+plyfile
 einops
 git+https://github.com/facebookresearch/pytorch3d.git  # https://github.com/facebookresearch/pytorch3d/releases
 
